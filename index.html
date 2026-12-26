@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>시군구 맞추기 - 우리동네 실루엣 | 한국 지도 퀴즈 무료 데일리</title>
+<meta name="description" content="외곽선 실루엣만 보고 대한민국 시군구를 6번 안에 맞히세요. 거리·방향·근접도 힌트, 매일 바뀌는 오늘의 지역과 무한 연습, 랭킹까지 무료 온라인 지도 퀴즈.">
+<meta name="keywords" content="시군구 맞추기, 지도 퀴즈, 한국 지리 퀴즈, 우리나라 지도 게임, 지역 맞추기, 데일리 게임, 무료 온라인, 랭킹">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#2f7d6d">
+<link rel="canonical" href="https://hoony8355.github.io/sigungu-shape/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta property="og:title" content="우리동네 실루엣 - 시군구 맞추기 한국 지도 퀴즈">
+<meta property="og:description" content="실루엣만 보고 시군구를 6번 안에 맞혀보세요. 거리·방향·근접도 힌트와 매일 새 문제, 랭킹까지!">
+<meta property="og:url" content="https://hoony8355.github.io/sigungu-shape/">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://hoony8355.github.io/sigungu-shape/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:site_name" content="우리동네 실루엣">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="우리동네 실루엣 - 시군구 맞추기 한국 지도 퀴즈">
+<meta name="twitter:description" content="실루엣만 보고 시군구를 6번 안에 맞혀보세요. 매일 새 문제, 무료 온라인.">
+<meta name="twitter:image" content="https://hoony8355.github.io/sigungu-shape/og.jpg">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"우리동네 실루엣","alternateName":"시군구 실루엣 맞추기","description":"대한민국 시·군·구의 외곽선 실루엣을 보고 6번 안에 지역 이름을 맞히는 무료 온라인 한국 지리 지도 퀴즈. 오답마다 거리, 방향, 근접도 힌트를 제공하고 매일 새로운 오늘의 지역과 랭킹을 지원합니다.","url":"https://hoony8355.github.io/sigungu-shape/","applicationCategory":"GameApplication","operatingSystem":"Web","inLanguage":"ko","isAccessibleForFree":true,"genre":["지리 퀴즈","지도 퀴즈","데일리 게임"],"offers":{"@type":"Offer","price":"0","priceCurrency":"KRW"}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"시군구 맞추기는 하루에 몇 번 할 수 있나요?","acceptedAnswer":{"@type":"Answer","text":"오늘의 지역은 하루에 한 곳이며 한국 시간 자정에 새 문제로 바뀝니다. 오늘의 지역은 한 번만 도전할 수 있고, 연습 모드는 횟수 제한 없이 무한으로 즐길 수 있습니다."}},
+{"@type":"Question","name":"근접도 퍼센트는 어떻게 계산하나요?","acceptedAnswer":{"@type":"Answer","text":"입력한 지역과 정답 지역의 중심점 사이 거리를 하버사인 공식으로 구한 뒤, 500km를 기준으로 가까울수록 100%에 가깝게 환산합니다. 맞닿아 있는 지역은 거리와 상관없이 인접이라고 따로 표시합니다."}},
+{"@type":"Question","name":"방향 화살표는 무엇을 뜻하나요?","acceptedAnswer":{"@type":"Answer","text":"입력한 지역에서 정답 지역이 있는 쪽을 8방위 화살표로 알려줍니다. 위쪽 화살표는 정답이 더 북쪽에 있다는 뜻이고, 오른쪽 위 화살표는 북동쪽에 있다는 뜻입니다."}},
+{"@type":"Question","name":"랭킹 점수는 어떻게 매겨지나요?","acceptedAnswer":{"@type":"Answer","text":"오늘의 지역을 맞힌 경우에만 점수가 생기며 (7 - 시도 횟수) × 1000 에서 걸린 시간(초, 최대 999초 차감)을 뺀 값입니다. 적은 시도로 빨리 맞힐수록 높은 점수이고, 맞히지 못하면 랭킹에 등록되지 않습니다."}},
+{"@type":"Question","name":"같은 이름의 지역은 어떻게 구분하나요?","acceptedAnswer":{"@type":"Answer","text":"중구, 동구, 서구처럼 여러 광역시에 같은 이름이 있는 지역은 자동완성 목록에 소속 시도가 함께 표시됩니다. 목록에서 정확한 지역을 골라 선택하면 됩니다. 초성만 입력해도 검색됩니다."}},
+{"@type":"Question","name":"지도 데이터는 최신 행정구역과 같은가요?","acceptedAnswer":{"@type":"Answer","text":"통계청 2018년 기준 행정구역 경계를 단순화해 사용하며 총 250개 지역입니다. 이후 일부 지역의 소속이 바뀐 경우가 있어 군위군은 대구광역시 소속으로 표기했습니다. 실루엣은 게임용으로 단순화되어 실제 경계와 조금 다를 수 있습니다."}},
+{"@type":"Question","name":"설치나 회원가입이 필요한가요?","acceptedAnswer":{"@type":"Answer","text":"필요하지 않습니다. 스마트폰과 PC 브라우저에서 바로 무료로 즐길 수 있고, 랭킹에 기록할 때만 닉네임을 입력합니다. 개인정보는 받지 않습니다."}}
+]}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"게임 모음","item":"https://hoony8355.github.io/"},{"@type":"ListItem","position":2,"name":"우리동네 실루엣","item":"https://hoony8355.github.io/sigungu-shape/"}]}
+</script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8240152082486968" crossorigin="anonymous"></script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-H78FYYLN2B"></script>
+<script>
+window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}
+gtag('js',new Date());gtag('config','G-H78FYYLN2B');
+</script>
+<script src="https://hoony8355.github.io/site-hub/hubkit.js"></script>
+<style>
+:root{--bg:#f3faf7;--fg:#1f2d2a;--card:#fff;--line:#d3e5df;--accent:#2f7d6d;--muted:#5f7a73;--bad:#c9503c;--good:#2e9d5a}
+body.dark{--bg:#0f1a17;--fg:#e4f1ed;--card:#17262a;--line:#2a4040;--accent:#5fc4ae;--muted:#9bb8b0;--bad:#ef7b66;--good:#58cf86}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:'Segoe UI','Apple SD Gothic Neo','Malgun Gothic',sans-serif;line-height:1.65;transition:background .25s,color .25s}
+header,main,footer{max-width:760px;margin:0 auto;padding:0 14px}
+header{display:flex;align-items:flex-start;justify-content:space-between;padding-top:14px;gap:8px}
+h1{font-size:1.3rem;margin:0;line-height:1.35}
+h2{font-size:1.2rem;margin:0 0 .5rem}
+h3{font-size:1.02rem;margin:1.2rem 0 .3rem}
+.sub{color:var(--muted);margin:.2rem 0 .8rem;font-size:.92rem}
+button{font:inherit;cursor:pointer;border:1px solid var(--line);background:var(--card);color:var(--fg);border-radius:10px;padding:.45rem .8rem}
+button:hover{border-color:var(--accent)}
+button.primary{background:var(--accent);color:#fff;border-color:var(--accent);font-weight:700}
+body.dark button.primary{color:#08201a}
+button:disabled{opacity:.45;cursor:default}
+.tabs{display:flex;gap:6px;margin:.4rem 0}
+.tabs button.on{background:var(--accent);color:#fff;border-color:var(--accent)}
+body.dark .tabs button.on{color:#08201a}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:.5rem 0;font-weight:700}
+#timer{font-variant-numeric:tabular-nums}
+#tries{letter-spacing:2px}
+#shapeBox{width:min(100%,340px);aspect-ratio:1;margin:0 auto;background:var(--card);border:1px solid var(--line);border-radius:16px;display:flex;align-items:center;justify-content:center}
+#shapeBox svg{width:92%;height:92%;display:block}
+#sp{fill:var(--accent);stroke:var(--accent);stroke-width:1;stroke-linejoin:round;fill-rule:evenodd}
+#hints{display:grid;gap:4px;margin:.7rem auto;max-width:480px;font-size:.92rem}
+#hints div{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:.25rem .6rem;color:var(--muted)}
+#hints div.on{color:var(--fg);border-color:var(--accent)}
+#inputRow{position:relative;max-width:480px;margin:.6rem auto}
+#inputRow .row{display:flex;gap:6px}
+#q{flex:1;min-width:0;font:inherit;font-size:1rem;padding:.6rem .8rem;border-radius:10px;border:2px solid var(--line);background:var(--card);color:var(--fg)}
+#q:focus{outline:none;border-color:var(--accent)}
+#sug{position:absolute;left:0;right:0;top:100%;z-index:20;margin:2px 0 0;padding:0;list-style:none;background:var(--card);border:1px solid var(--line);border-radius:10px;max-height:260px;overflow:auto;box-shadow:0 8px 24px rgba(0,0,0,.18);display:none}
+#sug li{padding:.5rem .8rem;cursor:pointer;display:flex;justify-content:space-between;gap:8px;border-bottom:1px solid var(--line)}
+#sug li:last-child{border-bottom:0}
+#sug li.hl,#sug li:hover{background:var(--accent);color:#fff}
+#sug li small{opacity:.75}
+#msg{min-height:1.5em;text-align:center;font-weight:600;margin:.2rem 0;font-size:.95rem}
+#guesses{max-width:480px;margin:.4rem auto;display:grid;gap:5px;min-height:60px}
+.g{display:grid;grid-template-columns:1.6rem 1fr auto auto auto;gap:8px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:.4rem .6rem;font-size:.95rem}
+.g .no{color:var(--muted);font-size:.8rem}
+.g .nm{font-weight:700;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.g .nm small{font-weight:400;color:var(--muted);margin-left:4px}
+.g .dist{font-variant-numeric:tabular-nums}
+.g .ar{font-size:1.3rem;width:1.6rem;text-align:center;font-weight:700}
+.g .pc{font-variant-numeric:tabular-nums;min-width:3.2rem;text-align:right;font-weight:700}
+.g.win{border-color:var(--good);background:rgba(46,157,90,.12)}
+.g .adj{grid-column:2/6;font-size:.8rem;color:var(--accent);margin-top:-4px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:1rem 1.1rem;margin:1rem 0}
+.card ul,.card ol{padding-left:1.2rem;margin:.4rem 0}
+.stat{display:flex;justify-content:space-around;margin:.6rem 0;font-size:.9rem;text-align:center}
+.stat b{display:block;font-size:1.25rem}
+details{border-bottom:1px solid var(--line);padding:.5rem 0}summary{cursor:pointer;font-weight:600}
+footer{padding:1.5rem 14px 3rem;color:var(--muted);font-size:.86rem;text-align:center}
+footer a{color:var(--muted)}
+.ad{margin:1rem 0;min-height:100px;text-align:center}
+.modal{position:fixed;inset:0;background:rgba(0,0,0,.55);display:none;align-items:center;justify-content:center;z-index:50;padding:16px}
+.modal.show{display:flex}
+.modal .box{background:var(--card);border-radius:16px;padding:1.2rem;max-width:400px;width:100%;text-align:center;max-height:92vh;overflow:auto}
+.modal .big{font-size:2.4rem}
+.modal svg{width:120px;height:120px}
+.modal .sp2{fill:var(--accent)}
+.modal .btns{display:flex;gap:6px;flex-wrap:wrap;justify-content:center;margin-top:.6rem}
+.modal .nbs{font-size:.88rem;color:var(--muted);margin:.4rem 0}
+.shareCard{white-space:pre;font-family:monospace;font-size:.85rem;background:var(--bg);border-radius:8px;padding:.4rem;margin:.5rem 0;line-height:1.35}
+.pcbar{display:inline-block;letter-spacing:1px}
+</style>
+</head>
+<body>
+<noscript>이 게임은 자바스크립트가 필요합니다. 브라우저에서 자바스크립트를 켜주세요.</noscript>
+<header>
+  <div><h1>🗺️ 우리동네 실루엣 <span style="font-weight:500;font-size:1rem">시군구 맞추기 지도 퀴즈</span></h1><div class="sub">실루엣만 보고 시·군·구를 6번 안에 맞혀보세요 · 매일 새 문제</div></div>
+  <button id="darkBtn" aria-label="다크 모드 전환">🌙</button>
+</header>
+<main>
+  <div class="tabs" role="tablist">
+    <button id="tabDaily" class="on" role="tab" aria-label="오늘의 지역 모드">📅 오늘의 지역</button>
+    <button id="tabFree" role="tab" aria-label="무한 연습 모드">🎲 무한 연습</button>
+  </div>
+  <div class="bar"><div id="tries" aria-label="남은 기회"></div><div id="info" class="sub" style="margin:0"></div><div id="timer" aria-label="경과 시간">⏱ 0초</div></div>
+  <div id="shapeBox"><svg id="shape" viewBox="0 0 400 400" role="img" aria-label="맞혀야 할 시군구의 외곽선 실루엣"><path id="sp" d=""/></svg></div>
+  <div id="hints"></div>
+  <div id="inputRow">
+    <div class="row"><input id="q" type="text" placeholder="시·군·구 이름 또는 초성 입력 (예: ㅅㅇㅅ)" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="시군구 이름 입력" role="combobox" aria-expanded="false" aria-controls="sug"><button id="go" class="primary" aria-label="추측 제출">추측</button></div>
+    <ul id="sug" role="listbox"></ul>
+  </div>
+  <div id="msg" role="status"></div>
+  <div id="guesses"></div>
+  <div style="text-align:center;margin:.4rem 0"><button id="resBtn" style="display:none">📋 결과 보기</button> <button id="newBtn" class="primary" style="display:none">🎲 다음 지역</button></div>
+
+  <section id="rank"></section>
+  <p class="sub" style="text-align:center">랭킹 점수 = (7 − 시도 횟수) × 1000 − 걸린 시간(초, 최대 999 차감). 오늘의 지역을 맞혔을 때만 등록돼요.</p>
+
+  <section class="card" id="mystats"><h2>📊 내 기록</h2>
+    <div class="stat"><div><b id="stStreak">0</b>연속 출석(일)</div><div><b id="stPlayed">0</b>플레이</div><div><b id="stWin">0%</b>정답률</div><div><b id="stBest">-</b>최고 점수</div></div>
+    <div class="sub" id="stDist" style="text-align:center;margin:0"></div>
+  </section>
+
+  <div class="ad"><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-8240152082486968" data-ad-format="auto" data-full-width-responsive="true"></ins></div>
+
+  <section class="card">
+    <h2>게임 방법</h2>
+    <p>우리동네 실루엣은 화면에 나타난 외곽선만 보고 대한민국의 시·군·구 가운데 어느 지역인지 맞히는 무료 지도 퀴즈입니다. 지도 위의 이름, 도로, 강 같은 글자 정보는 하나도 없고 오직 모양만 단서입니다. 같은 지역을 6번 안에 맞히면 성공입니다.</p>
+    <ol>
+      <li><b>입력</b>: 입력창에 지역 이름을 치면 자동완성 목록이 뜹니다. 한글 부분 일치와 초성 검색(예: ㅅㅇㅅ → 수원시)을 모두 지원하며, 목록에서 지역을 골라 선택해야 제출됩니다.</li>
+      <li><b>오답 힌트</b>: 틀리면 입력한 지역의 중심에서 정답 지역의 중심까지 거리(km), 정답이 있는 방향(8방위 화살표), 근접도(%)가 표시됩니다. 서로 맞닿은 지역이면 인접 표시가 붙습니다.</li>
+      <li><b>단계별 힌트</b>: 2번 틀리면 정답 지역의 면적, 3번 틀리면 소속 시도, 5번 틀리면 이름의 글자 수와 첫 초성이 공개됩니다.</li>
+      <li><b>정답</b>: 맞히면 소속 시도와 맞닿은 이웃 지역을 알려 주고, 오늘의 지역이라면 점수를 랭킹에 올릴 수 있습니다.</li>
+    </ol>
+    <h3>두 가지 모드</h3>
+    <p><b>오늘의 지역</b>은 하루에 한 곳이 정해지는 데일리 모드로, 한국 시간 자정에 바뀌며 모든 사람이 같은 지역을 풉니다. 결과는 이모지 카드로 공유할 수 있고 연속 출석 기록이 쌓입니다. <b>무한 연습</b>은 무작위 지역이 계속 나오는 모드로, 횟수 제한이 없고 랭킹과는 무관하게 지리 감각을 기르기에 좋습니다.</p>
+    <h3>점수 계산</h3>
+    <p>오늘의 지역을 맞힌 경우 점수는 (7 − 시도 횟수) × 1,000 에서 걸린 시간(초, 최대 999초)을 뺀 값입니다. 첫 시도에 정답이면 6,000점대, 6번째에 맞히면 1,000점 이하입니다. 같은 시도 횟수라면 더 빨리 푼 사람이 위에 오릅니다. 시간은 이 페이지가 화면에 열려 있는 동안만 계산됩니다.</p>
+  </section>
+
+  <section class="card">
+    <h2>지리 퀴즈 풀이 팁</h2>
+    <p>실루엣 퀴즈는 먼저 어떤 종류의 지역인지 추리하는 데서 출발합니다. 아래 단서를 순서대로 떠올려 보세요.</p>
+    <ul>
+      <li><b>섬이 보이는가</b>: 점처럼 흩어진 작은 섬이 많으면 신안군, 옹진군, 통영시, 완도군 같은 다도해·서해 5도 쪽입니다. 길쭉한 타원 하나에 작은 섬이 곁들여지면 제주시나 서귀포시를 의심해 보세요. 둥근 섬 하나라면 울릉군 하나뿐입니다.</li>
+      <li><b>해안선이 있는가</b>: 톱니처럼 복잡하게 들쭉날쭉한 해안은 남해안과 서해안(전남, 경남, 충남 태안·서산 등)에서 자주 나옵니다. 동해안은 비교적 곧은 선이라 강릉, 삼척, 울진처럼 길쭉하고 매끈한 모양이 많습니다.</li>
+      <li><b>내륙인가</b>: 바다와 닿는 매끈한 변이 전혀 없고 사방이 구불구불한 능선 모양이라면 강원 산간이나 경북·충북 내륙 군 지역일 확률이 높습니다. 면적이 큰 홍천군, 인제군, 평창군은 덩치로 구분됩니다.</li>
+      <li><b>아주 작고 촘촘한가</b>: 서울, 부산, 대구, 광주, 대전의 자치구는 크기가 작고 모양이 단순하며 도시 안쪽에 있으면 다른 구와 맞닿은 변이 많습니다. 강을 낀 종로구·성동구 같은 서울 구와 해안을 낀 부산 구는 서로 다르게 생겼습니다.</li>
+      <li><b>모양 특징</b>: 한쪽이 가늘게 튀어나온 반도형(태안군, 고흥군, 해남군), 가운데가 비어 있는 듯한 도넛형, 길게 뻗은 띠 모양(울진군) 등 눈에 띄는 형태를 기억하면 다음 추측이 훨씬 쉬워집니다.</li>
+    </ul>
+    <h3>오답 힌트 활용법</h3>
+    <p>첫 추측은 모양과 크기만 보고 큰 도시처럼 가운데 값을 던지는 것이 효율적입니다. 예를 들어 충북 청주나 경북 안동 같은 내륙의 중앙을 찍으면 방향 화살표와 거리로 정답이 동서남북 중 어디쯤인지 금세 좁혀집니다. 근접도가 90%를 넘으면 정답과 맞닿았거나 바로 옆 지역입니다. 이때는 지도를 머릿속에 그려 이웃 시군을 차례로 입력해 보세요.</p>
+  </section>
+
+  <section class="card">
+    <h2>전국 시도와 시군구 구성</h2>
+    <p>이 게임에는 전국 250개 시·군·구가 문제와 정답 후보로 들어 있습니다. 수원시, 성남시, 고양시, 용인시, 안산시, 안양시, 청주시, 천안시, 전주시, 포항시, 창원시처럼 구가 있는 큰 시는 구 단위로 나누어 포함했습니다. 시도별 지역 수는 다음과 같습니다.</p>
+    <ul>
+      <li>서울특별시: 25개 자치구 (종로구, 강남구, 송파구 등)</li>
+      <li>부산광역시: 15개 구와 기장군, 대구광역시: 7개 구와 달성군·군위군</li>
+      <li>인천광역시: 8개 구와 강화군·옹진군, 광주광역시: 5개 구, 대전광역시: 5개 구, 울산광역시: 4개 구와 울주군</li>
+      <li>세종특별자치시: 1개 지역</li>
+      <li>경기도: 42개 (시와 일반구 포함), 강원도: 18개, 충청북도: 14개, 충청남도: 16개</li>
+      <li>전라북도: 15개, 전라남도: 22개, 경상북도: 23개, 경상남도: 22개</li>
+      <li>제주특별자치도: 제주시, 서귀포시 2개</li>
+    </ul>
+    <p>중구, 동구, 서구, 남구, 북구, 강서구, 고성군처럼 이름이 겹치는 지역은 자동완성 목록과 정답 표시에 소속 시도를 함께 붙여 헷갈리지 않게 했습니다. 지역 구분은 2018년 통계청 행정구역 기준이며 일부 소속 변경(군위군의 대구 편입)만 반영했습니다. 이후의 행정구역 개편은 반영되지 않았을 수 있습니다.</p>
+  </section>
+
+  <section class="card">
+    <h2>이 게임이 도움 되는 점</h2>
+    <p>하루 한 문제, 몇 분이면 끝나는 짧은 퀴즈이지만 우리나라 지리를 입체적으로 익히기에 좋습니다. 학생에게는 사회·지리 과목의 지역 위치와 행정구역 학습에, 직장인과 여행을 좋아하는 분께는 가보지 못한 시군의 위치와 모양을 알게 되는 계기가 됩니다. 이사, 출장, 여행 계획을 세우며 막연히 알던 지명이 지도에서 어디쯤인지 감각이 쌓이고, 친구나 가족과 결과 카드를 공유하면 같은 문제를 두고 이야기를 나누는 재미도 있습니다.</p>
+    <h3>업데이트와 운영 안내</h3>
+    <p>오늘의 지역은 날짜를 기준으로 전 세계 어디서나 같은 지역이 나오도록 고정되어 있어 서버 없이도 모두가 같은 문제를 풉니다. 지도 모양은 용량과 속도를 위해 지역마다 약 200개 이내의 점으로 단순화한 것이라 실제 경계와 미세한 차이가 있을 수 있습니다. 이용 중 오류나 개선 의견은 아래 문의 링크로 알려 주세요. 앞으로 읍·면·동 모드, 광역 시도 모드 등을 추가할 계획입니다.</p>
+  </section>
+
+  <section class="card" id="faq">
+    <h2>자주 묻는 질문</h2>
+    <details><summary>시군구 맞추기는 하루에 몇 번 할 수 있나요?</summary><p>오늘의 지역은 하루에 한 곳이며 한국 시간 자정에 새 문제로 바뀝니다. 오늘의 지역은 한 번만 도전할 수 있고, 연습 모드는 횟수 제한 없이 무한으로 즐길 수 있습니다.</p></details>
+    <details><summary>근접도 퍼센트는 어떻게 계산하나요?</summary><p>입력한 지역과 정답 지역의 중심점 사이 거리를 하버사인 공식으로 구한 뒤, 500km를 기준으로 가까울수록 100%에 가깝게 환산합니다. 맞닿아 있는 지역은 거리와 상관없이 인접이라고 따로 표시합니다.</p></details>
+    <details><summary>방향 화살표는 무엇을 뜻하나요?</summary><p>입력한 지역에서 정답 지역이 있는 쪽을 8방위 화살표로 알려줍니다. 위쪽 화살표는 정답이 더 북쪽에 있다는 뜻이고, 오른쪽 위 화살표는 북동쪽에 있다는 뜻입니다.</p></details>
+    <details><summary>랭킹 점수는 어떻게 매겨지나요?</summary><p>오늘의 지역을 맞힌 경우에만 점수가 생기며 (7 - 시도 횟수) × 1000 에서 걸린 시간(초, 최대 999초 차감)을 뺀 값입니다. 적은 시도로 빨리 맞힐수록 높은 점수이고, 맞히지 못하면 랭킹에 등록되지 않습니다.</p></details>
+    <details><summary>같은 이름의 지역은 어떻게 구분하나요?</summary><p>중구, 동구, 서구처럼 여러 광역시에 같은 이름이 있는 지역은 자동완성 목록에 소속 시도가 함께 표시됩니다. 목록에서 정확한 지역을 골라 선택하면 됩니다. 초성만 입력해도 검색됩니다.</p></details>
+    <details><summary>지도 데이터는 최신 행정구역과 같은가요?</summary><p>통계청 2018년 기준 행정구역 경계를 단순화해 사용하며 총 250개 지역입니다. 이후 일부 지역의 소속이 바뀐 경우가 있어 군위군은 대구광역시 소속으로 표기했습니다. 실루엣은 게임용으로 단순화되어 실제 경계와 조금 다를 수 있습니다.</p></details>
+    <details><summary>설치나 회원가입이 필요한가요?</summary><p>필요하지 않습니다. 스마트폰과 PC 브라우저에서 바로 무료로 즐길 수 있고, 랭킹에 기록할 때만 닉네임을 입력합니다. 개인정보는 받지 않습니다.</p></details>
+  </section>
+
+  <div class="ad"><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-8240152082486968" data-ad-format="auto" data-full-width-responsive="true"></ins></div>
+  <div id="more"></div>
+</main>
+<footer>
+  <p><a href="privacy.html">개인정보처리방침</a> · <a href="https://hoony8355.github.io/">문의 hoony8355.github.io</a></p>
+  <p>지도 데이터 출처: <a href="https://github.com/southkorea/southkorea-maps" target="_blank" rel="noopener">southkorea/southkorea-maps</a> (통계청 KOSTAT 행정구역 경계 2018, CC BY 4.0), 좌표 단순화·SVG 변환.</p>
+  <p>© 2026 우리동네 실루엣 · 무료 온라인 시군구 맞추기 지도 퀴즈</p>
+</footer>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-label="결과"><div class="box" id="modalBox"></div></div>
+
+<script src="data.js"></script>
+<script>
+(function(){
+var G=window.GEO||[],N=G.length;
+function $(id){return document.getElementById(id)}
+var HK=window.HubKit;
+try{HK&&HK.init({site:'sigungu-shape',order:'desc',unit:'점',name:'우리동네 실루엣'})}catch(e){}
+function ls(k,v){try{if(v===undefined)return localStorage.getItem(k);if(v===null)localStorage.removeItem(k);else localStorage.setItem(k,v)}catch(e){return null}}
+function jget(k,d){try{var v=JSON.parse(ls(k));return v||d}catch(e){return d}}
+function today(){return new Date(Date.now()+324e5).toISOString().slice(0,10).replace(/-/g,'')}
+function dayNum(s){return Math.floor(Date.UTC(+s.slice(0,4),+s.slice(4,6)-1,+s.slice(6,8))/864e5)}
+var EPOCH=dayNum('20261227');
+function mulberry(a){return function(){a|=0;a=a+0x6D2B79F5|0;var t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}}
+var perm=(function(){var r=mulberry(20261227),p=[],i;for(i=0;i<N;i++)p.push(i);for(i=N-1;i>0;i--){var j=Math.floor(r()*(i+1)),t=p[i];p[i]=p[j];p[j]=t}return p})();
+function dailyAns(d){return perm[(((dayNum(d)-EPOCH)%N)+N)%N]}
+function dailyNo(d){return dayNum(d)-EPOCH+1}
+var CH='ㄱㄲㄴㄷㄸㄹㅁㅂㅃㅅㅆㅇㅈㅉㅊㅋㅌㅍㅎ';
+function cho(s){var o='';for(var i=0;i<s.length;i++){var c=s.charCodeAt(i);if(c>=44032&&c<=55203)o+=CH.charAt(Math.floor((c-44032)/588));else if(s.charAt(i)!==' ')o+=s.charAt(i)}return o}
+var IDX=G.map(function(g){var nm=g.n.replace(/\s/g,'');return {nm:nm,full:g.s+nm,full2:g.f+nm,chn:cho(nm),chf:cho(g.s+nm)}});
+function label(i){return G[i].n}
+function hav(a,b){var R=6371,r=Math.PI/180,dLa=(b.la-a.la)*r,dLo=(b.lo-a.lo)*r;var h=Math.sin(dLa/2)*Math.sin(dLa/2)+Math.cos(a.la*r)*Math.cos(b.la*r)*Math.sin(dLo/2)*Math.sin(dLo/2);return 2*R*Math.asin(Math.sqrt(h))}
+function bearing(a,b){var r=Math.PI/180,y=Math.sin((b.lo-a.lo)*r)*Math.cos(b.la*r),x=Math.cos(a.la*r)*Math.sin(b.la*r)-Math.sin(a.la*r)*Math.cos(b.la*r)*Math.cos((b.lo-a.lo)*r);return (Math.atan2(y,x)/r+360)%360}
+var ARR=['↑','↗','→','↘','↓','↙','←','↖'];
+function arrow(a,b){return ARR[Math.round(bearing(a,b)/45)%8]}
+function pct(d){return Math.max(0,Math.round((1-d/500)*100))}
+function fmtSec(s){return s>=60?Math.floor(s/60)+'분 '+(s%60)+'초':s+'초'}
+var MAXT=6;
+var S={mode:'daily',ans:0,g:[],st:'p',sec:0,date:'',sub:0};
+var board=null,timerId=null,tick=0;
+
+function saveDaily(){if(S.mode!=='daily')return;ls('sgs_d_'+S.date,JSON.stringify({g:S.g,st:S.st,sec:S.sec,sub:S.sub}))}
+function startMode(mode){
+  S.mode=mode;$('tabDaily').classList.toggle('on',mode==='daily');$('tabFree').classList.toggle('on',mode==='free');
+  $('msg').textContent='';$('q').value='';hideSug();
+  if(mode==='daily'){
+    S.date=today();S.ans=dailyAns(S.date);
+    var sv=jget('sgs_d_'+S.date,null);
+    S.g=sv?sv.g:[];S.st=sv?sv.st:'p';S.sec=sv?sv.sec:0;S.sub=sv?sv.sub:0;
+  }else{
+    S.ans=Math.floor(Math.random()*N);S.g=[];S.st='p';S.sec=0;S.sub=0;
+  }
+  render();
+}
+function wrongCount(){return S.g.filter(function(i){return i!==S.ans}).length}
+function render(){
+  var a=G[S.ans];
+  $('sp').setAttribute('d',a.d);
+  $('info').textContent=S.mode==='daily'?'오늘의 지역 #'+dailyNo(S.date):'무한 연습';
+  var left=MAXT-S.g.length,t='';
+  for(var i=0;i<MAXT;i++)t+=i<S.g.length?(S.g[i]===S.ans?'🟩':'⬛'):'⬜';
+  $('tries').textContent=t;$('tries').setAttribute('aria-label','남은 기회 '+left+'번');
+  $('timer').textContent='⏱ '+fmtSec(S.sec);
+  // hints
+  var w=wrongCount(),h='';
+  h+=hintLine(w>=2,'📐 면적: 약 '+a.a.toLocaleString('ko-KR')+' km²','🔒 2번 틀리면 면적 공개');
+  h+=hintLine(w>=3,'🏛️ 소속: '+a.f,'🔒 3번 틀리면 소속 시도 공개');
+  var nm=a.n.replace(/\s/g,'');
+  h+=hintLine(w>=5,'🔤 이름은 '+nm.length+'글자, 첫 초성 '+cho(nm).charAt(0),'🔒 5번 틀리면 글자 수와 첫 초성 공개');
+  $('hints').innerHTML=h;
+  // guesses
+  var gh='';
+  S.g.forEach(function(gi,k){
+    var g=G[gi];
+    if(gi===S.ans){gh+='<div class="g win"><span class="no">'+(k+1)+'</span><span class="nm">'+esc(g.n)+'<small>'+g.s+'</small></span><span class="dist">0 km</span><span class="ar">🎉</span><span class="pc">100%</span></div>';return}
+    var d=hav(g,a),p=pct(d),adj=a.b.indexOf(gi)>=0;
+    gh+='<div class="g"><span class="no">'+(k+1)+'</span><span class="nm">'+esc(g.n)+'<small>'+g.s+'</small></span><span class="dist">'+Math.round(d).toLocaleString('ko-KR')+' km</span><span class="ar" aria-label="정답 방향">'+arrow(g,a)+'</span><span class="pc">'+p+'%</span>'+(adj?'<span class="adj">맞닿은 인접 지역이에요!</span>':'')+'</div>';
+  });
+  $('guesses').innerHTML=gh;
+  var over=S.st!=='p';
+  $('q').disabled=over;$('go').disabled=over;
+  $('resBtn').style.display=over?'':'none';
+  $('newBtn').style.display=(over&&S.mode==='free')?'':'none';
+  if(over)$('msg').textContent=S.st==='w'?'정답: '+a.n+' ('+a.f+')':'아쉬워요! 정답은 '+a.s+' '+a.n+' 이었어요.';
+  renderStats();
+}
+function hintLine(on,t,lock){return '<div class="'+(on?'on':'')+'">'+(on?t:lock)+'</div>'}
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+
+/* 자동완성 */
+var cands=[],hl=-1;
+function search(q){
+  q=q.replace(/\s/g,'');if(!q)return [];
+  var isCho=/^[ㄱ-ㅎ]+$/.test(q),res=[];
+  for(var i=0;i<N;i++){
+    if(S.g.indexOf(i)>=0)continue;
+    var x=IDX[i],m=false,sc=9;
+    if(isCho){if(x.chn.indexOf(q)===0){m=true;sc=0}else if(x.chn.indexOf(q)>0||x.chf.indexOf(q)>=0){m=true;sc=2}}
+    else{if(x.nm.indexOf(q)===0){m=true;sc=0}else if(x.nm.indexOf(q)>0){m=true;sc=1}else if(x.full.indexOf(q)>=0||x.full2.indexOf(q)>=0){m=true;sc=2}}
+    if(m)res.push([sc,i]);
+  }
+  res.sort(function(a,b){return a[0]-b[0]||(G[a[1]].n<G[b[1]].n?-1:1)});
+  return res.slice(0,10).map(function(r){return r[1]});
+}
+function showSug(){
+  var q=$('q').value;cands=search(q);hl=cands.length?0:-1;
+  var ul=$('sug');
+  if(!cands.length){ul.style.display='none';$('q').setAttribute('aria-expanded','false');return}
+  ul.innerHTML=cands.map(function(i,k){return '<li role="option" data-i="'+i+'" class="'+(k===hl?'hl':'')+'"><span>'+esc(G[i].n)+'</span><small>'+G[i].s+'</small></li>'}).join('');
+  ul.style.display='block';$('q').setAttribute('aria-expanded','true');
+}
+function hideSug(){$('sug').style.display='none';$('q').setAttribute('aria-expanded','false');cands=[];hl=-1}
+function moveHl(d){if(!cands.length)return;hl=(hl+d+cands.length)%cands.length;var lis=$('sug').children;for(var i=0;i<lis.length;i++)lis[i].classList.toggle('hl',i===hl);if(lis[hl])lis[hl].scrollIntoView({block:'nearest'})}
+$('q').addEventListener('input',showSug);
+$('q').addEventListener('keydown',function(e){
+  if(e.key==='ArrowDown'){e.preventDefault();moveHl(1)}
+  else if(e.key==='ArrowUp'){e.preventDefault();moveHl(-1)}
+  else if(e.key==='Escape'){hideSug()}
+  else if(e.key==='Enter'){e.preventDefault();doGuess()}
+});
+$('sug').addEventListener('mousedown',function(e){var li=e.target.closest('li');if(li){e.preventDefault();guess(+li.getAttribute('data-i'))}});
+$('go').addEventListener('click',doGuess);
+document.addEventListener('click',function(e){if(!e.target.closest('#inputRow'))hideSug()});
+function doGuess(){
+  if(S.st!=='p')return;
+  var q=$('q').value.replace(/\s/g,'');
+  if(!cands.length)cands=search($('q').value);
+  if(!q){$('msg').textContent='지역 이름을 입력해 주세요.';return}
+  var pick=-1;
+  if(hl>=0&&cands.length)pick=cands[hl];
+  if(pick<0){$('msg').textContent='목록에 없는 지역이에요. 자동완성에서 골라 주세요.';return}
+  guess(pick);
+}
+function guess(i){
+  if(S.st!=='p'||S.g.indexOf(i)>=0)return;
+  var first=S.g.length===0;
+  S.g.push(i);$('q').value='';hideSug();
+  if(first){
+    HK&&HK.hit('p');
+    if(S.mode==='daily')touchStreak();
+  }
+  if(i===S.ans)S.st='w';else if(S.g.length>=MAXT)S.st='l';
+  saveDaily();render();
+  if(S.st!=='p')finish();else $('q').focus();
+}
+function touchStreak(){
+  var st=jget('sgs_stats',{played:0,wins:0,dist:[0,0,0,0,0,0],streak:0,last:'',best:0});
+  var t=S.date;
+  if(st.last!==t){
+    var y=new Date((dayNum(t)-1)*864e5).toISOString().slice(0,10).replace(/-/g,'');
+    st.streak=(st.last===y)?st.streak+1:1;st.last=t;
+    ls('sgs_stats',JSON.stringify(st));
+  }
+}
+function score(){return (7-S.g.length)*1000-Math.min(999,S.sec)}
+function renderStats(){
+  var st=jget('sgs_stats',{played:0,wins:0,dist:[0,0,0,0,0,0],streak:0,last:'',best:0});
+  $('stStreak').textContent=st.streak;$('stPlayed').textContent=st.played;
+  $('stWin').textContent=st.played?Math.round(st.wins/st.played*100)+'%':'-';
+  $('stBest').textContent=st.best?st.best.toLocaleString('ko-KR'):'-';
+  $('stDist').textContent='맞힌 시도 분포: '+st.dist.map(function(n,i){return (i+1)+'회 '+n}).join(' · ');
+}
+function recordStats(){
+  var st=jget('sgs_stats',{played:0,wins:0,dist:[0,0,0,0,0,0],streak:0,last:'',best:0});
+  st.played++;
+  if(S.st==='w'){st.wins++;st.dist[S.g.length-1]=(st.dist[S.g.length-1]||0)+1;var sc=score();if(sc>st.best)st.best=sc}
+  ls('sgs_stats',JSON.stringify(st));
+}
+function shareText(){
+  var rows=S.g.map(function(gi){
+    if(gi===S.ans)return '🟩🟩🟩🟩🟩';
+    var n=Math.round(pct(hav(G[gi],G[S.ans]))/20),s='';for(var k=0;k<5;k++)s+=k<n?'🟩':'⬜';return s;
+  });
+  var head='🗺️ 우리동네 실루엣 '+(S.mode==='daily'?'#'+dailyNo(S.date):'연습')+' '+(S.st==='w'?S.g.length:'X')+'/'+MAXT;
+  return head+'\n'+rows.join('\n')+'\nhttps://hoony8355.github.io/sigungu-shape/';
+}
+function finish(){
+  if(S.mode==='daily'){recordStats();saveDaily()}
+  if(S.st==='w')HK&&HK.hit('c');
+  showResult();
+  if(S.mode==='daily'&&S.st==='w')trySubmit();
+  renderStats();
+}
+function trySubmit(){
+  if(!HK||S.mode!=='daily'||S.st!=='w')return;
+  var extra=S.g.length+'회 '+S.sec+'초';
+  HK.submit(score(),extra).then(function(r){
+    if(r&&r.ok){S.sub=1;saveDaily();var el=$('subMsg');if(el)el.textContent=r.skipped?'오늘 이미 더 좋은 기록이 등록돼 있어요.':'랭킹에 등록했어요!';var b=$('subBtn');if(b)b.style.display='none'}
+    if(board)board.refresh();
+  }).catch(function(){});
+}
+function showResult(){
+  var a=G[S.ans],win=S.st==='w';
+  var nbs=a.b.map(function(i){return G[i].n}).slice(0,8).join(', ');
+  var html='<div class="big">'+(win?'🎉':'😢')+'</div><h2 style="margin:.2rem 0">'+(win?S.g.length+'번 만에 정답!':'아쉬워요, 정답은...')+'</h2>'
+   +'<svg viewBox="0 0 400 400" aria-hidden="true"><path class="sp2" fill-rule="evenodd" d="'+a.d+'"/></svg>'
+   +'<div style="font-weight:700;font-size:1.15rem">'+esc(a.n)+'</div><div class="sub" style="margin:0">'+a.f+' · 면적 약 '+a.a.toLocaleString('ko-KR')+' km²</div>'
+   +'<div class="nbs">'+(a.nn?'가까운 지역: ':'맞닿은 지역: ')+esc(nbs)+'</div>';
+  if(S.mode==='daily'&&win)html+='<div style="font-weight:700">점수 '+score().toLocaleString('ko-KR')+'점 <span class="sub">('+S.g.length+'회 · '+fmtSec(S.sec)+')</span></div><div class="sub" id="subMsg" style="margin:.2rem 0">'+(S.sub?'랭킹에 등록했어요.':'')+'</div>';
+  else if(S.mode==='daily')html+='<div class="sub">내일 새로운 지역에 도전해 보세요. 오늘의 랭킹은 맞힌 사람만 등록돼요.</div>';
+  html+='<div class="shareCard">'+esc(shareText())+'</div><div class="btns"><button class="primary" id="shBtn">📤 결과 공유</button>'
+   +(S.mode==='daily'&&win?'<button id="subBtn" style="'+(S.sub?'display:none':'')+'">🏆 랭킹 등록</button>':'')
+   +(S.mode==='free'?'<button id="nxBtn">🎲 다음 지역</button>':'<button id="prBtn">🎲 연습하기</button>')+'<button id="clBtn">닫기</button></div>';
+  $('modalBox').innerHTML=html;$('modal').classList.add('show');
+  $('shBtn').onclick=function(){var t=shareText();if(HK&&HK.share)HK.share(t,$('shBtn'));else if(navigator.clipboard){navigator.clipboard.writeText(t);$('shBtn').textContent='복사됨!'}};
+  $('clBtn').onclick=closeModal;
+  if($('subBtn'))$('subBtn').onclick=trySubmit;
+  if($('nxBtn'))$('nxBtn').onclick=function(){closeModal();startMode('free')};
+  if($('prBtn'))$('prBtn').onclick=function(){closeModal();startMode('free')};
+}
+function closeModal(){$('modal').classList.remove('show')}
+$('modal').addEventListener('click',function(e){if(e.target===$('modal'))closeModal()});
+$('resBtn').addEventListener('click',showResult);
+$('newBtn').addEventListener('click',function(){startMode('free')});
+$('tabDaily').addEventListener('click',function(){if(S.mode!=='daily')startMode('daily')});
+$('tabFree').addEventListener('click',function(){if(S.mode!=='free')startMode('free')});
+$('darkBtn').addEventListener('click',function(){var d=document.body.classList.toggle('dark');ls('sgs_dark',d?'1':'0');$('darkBtn').textContent=d?'☀️':'🌙'});
+if(ls('sgs_dark')==='1'||(ls('sgs_dark')===null&&window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches)){document.body.classList.add('dark');$('darkBtn').textContent='☀️'}
+setInterval(function(){
+  if(S.st!=='p'||document.hidden)return;
+  S.sec++;$('timer').textContent='⏱ '+fmtSec(S.sec);
+  if(S.mode==='daily'&&(++tick%5===0))saveDaily();
+},1000);
+document.addEventListener('visibilitychange',function(){if(document.hidden)saveDaily()});
+window.addEventListener('pagehide',saveDaily);
+if(HK){try{board=HK.renderBoard($('rank'),{title:'🏆 오늘의 랭킹',top:20});board.refresh();HK.moreGames($('more'))}catch(e){}}
+try{[].forEach.call(document.querySelectorAll('ins.adsbygoogle'),function(){(window.adsbygoogle=window.adsbygoogle||[]).push({})})}catch(e){}
+window.__sgs={S:S,G:G,startMode:startMode,guess:guess,hav:hav,bearing:bearing,search:search,dailyAns:dailyAns,perm:perm};
+startMode('daily');
+if(S.st!=='p'){/* 이미 오늘 완료 */}
+})();
+</script>
+</body>
+</html>
