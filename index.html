@@ -102,7 +102,9 @@ body.dark .tabs button.on{color:#08201a}
 details{border-bottom:1px solid var(--line);padding:.5rem 0}summary{cursor:pointer;font-weight:600}
 footer{padding:1.5rem 14px 3rem;color:var(--muted);font-size:.86rem;text-align:center}
 footer a{color:var(--muted)}
-.ad{margin:1rem 0;min-height:100px;text-align:center}
+.ad{margin:1rem 0;min-height:100px;text-align:center;overflow:hidden;max-width:100%}
+.tb{display:inline-block;width:1.1rem;height:1.1rem;border-radius:4px;margin:0 2px;vertical-align:middle;border:2px solid var(--line);background:var(--card)}
+.tb.x{background:var(--bad);border-color:var(--bad)}.tb.o{background:var(--good);border-color:var(--good)}
 .modal{position:fixed;inset:0;background:rgba(0,0,0,.55);display:none;align-items:center;justify-content:center;z-index:50;padding:16px}
 .modal.show{display:flex}
 .modal .box{background:var(--card);border-radius:16px;padding:1.2rem;max-width:400px;width:100%;text-align:center;max-height:92vh;overflow:auto}
@@ -111,7 +113,7 @@ footer a{color:var(--muted)}
 .modal .sp2{fill:var(--accent)}
 .modal .btns{display:flex;gap:6px;flex-wrap:wrap;justify-content:center;margin-top:.6rem}
 .modal .nbs{font-size:.88rem;color:var(--muted);margin:.4rem 0}
-.shareCard{white-space:pre;font-family:monospace;font-size:.85rem;background:var(--bg);border-radius:8px;padding:.4rem;margin:.5rem 0;line-height:1.35}
+.shareCard{white-space:pre-wrap;word-break:break-all;font-size:.85rem;background:var(--bg);border-radius:8px;padding:.4rem;margin:.5rem 0;line-height:1.3}
 .pcbar{display:inline-block;letter-spacing:1px}
 </style>
 </head>
@@ -239,7 +241,7 @@ function dailyNo(d){return dayNum(d)-EPOCH+1}
 var CH='ㄱㄲㄴㄷㄸㄹㅁㅂㅃㅅㅆㅇㅈㅉㅊㅋㅌㅍㅎ';
 function cho(s){var o='';for(var i=0;i<s.length;i++){var c=s.charCodeAt(i);if(c>=44032&&c<=55203)o+=CH.charAt(Math.floor((c-44032)/588));else if(s.charAt(i)!==' ')o+=s.charAt(i)}return o}
 var IDX=G.map(function(g){var nm=g.n.replace(/\s/g,'');return {nm:nm,full:g.s+nm,full2:g.f+nm,chn:cho(nm),chf:cho(g.s+nm)}});
-function label(i){return G[i].n}
+var DUP={};G.forEach(function(g){DUP[g.n]=(DUP[g.n]||0)+1});
 function hav(a,b){var R=6371,r=Math.PI/180,dLa=(b.la-a.la)*r,dLo=(b.lo-a.lo)*r;var h=Math.sin(dLa/2)*Math.sin(dLa/2)+Math.cos(a.la*r)*Math.cos(b.la*r)*Math.sin(dLo/2)*Math.sin(dLo/2);return 2*R*Math.asin(Math.sqrt(h))}
 function bearing(a,b){var r=Math.PI/180,y=Math.sin((b.lo-a.lo)*r)*Math.cos(b.la*r),x=Math.cos(a.la*r)*Math.sin(b.la*r)-Math.sin(a.la*r)*Math.cos(b.la*r)*Math.cos((b.lo-a.lo)*r);return (Math.atan2(y,x)/r+360)%360}
 var ARR=['↑','↗','→','↘','↓','↙','←','↖'];
@@ -269,8 +271,8 @@ function render(){
   $('sp').setAttribute('d',a.d);
   $('info').textContent=S.mode==='daily'?'오늘의 지역 #'+dailyNo(S.date):'무한 연습';
   var left=MAXT-S.g.length,t='';
-  for(var i=0;i<MAXT;i++)t+=i<S.g.length?(S.g[i]===S.ans?'🟩':'⬛'):'⬜';
-  $('tries').textContent=t;$('tries').setAttribute('aria-label','남은 기회 '+left+'번');
+  for(var i=0;i<MAXT;i++)t+='<span class="tb'+(i<S.g.length?(S.g[i]===S.ans?' o':' x'):'')+'"></span>';
+  $('tries').innerHTML=t;$('tries').setAttribute('aria-label','남은 기회 '+left+'번');
   $('timer').textContent='⏱ '+fmtSec(S.sec);
   // hints
   var w=wrongCount(),h='';
@@ -292,7 +294,7 @@ function render(){
   $('q').disabled=over;$('go').disabled=over;
   $('resBtn').style.display=over?'':'none';
   $('newBtn').style.display=(over&&S.mode==='free')?'':'none';
-  if(over)$('msg').textContent=S.st==='w'?'정답: '+a.n+' ('+a.f+')':'아쉬워요! 정답은 '+a.s+' '+a.n+' 이었어요.';
+  if(over)$('msg').textContent=S.st==='w'?'정답: '+a.n+' ('+a.f+')':'아쉬워요! 정답은 '+a.n+'('+a.f+')였어요.';
   renderStats();
 }
 function hintLine(on,t,lock){return '<div class="'+(on?'on':'')+'">'+(on?t:lock)+'</div>'}
@@ -402,7 +404,7 @@ function trySubmit(){
 }
 function showResult(){
   var a=G[S.ans],win=S.st==='w';
-  var nbs=a.b.map(function(i){return G[i].n}).slice(0,8).join(', ');
+  var nbs=a.b.map(function(i){return DUP[G[i].n]>1?G[i].s+' '+G[i].n:G[i].n}).slice(0,8).join(', ');
   var html='<div class="big">'+(win?'🎉':'😢')+'</div><h2 style="margin:.2rem 0">'+(win?S.g.length+'번 만에 정답!':'아쉬워요, 정답은...')+'</h2>'
    +'<svg viewBox="0 0 400 400" aria-hidden="true"><path class="sp2" fill-rule="evenodd" d="'+a.d+'"/></svg>'
    +'<div style="font-weight:700;font-size:1.15rem">'+esc(a.n)+'</div><div class="sub" style="margin:0">'+a.f+' · 면적 약 '+a.a.toLocaleString('ko-KR')+' km²</div>'
